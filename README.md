@@ -1,4 +1,3 @@
-# habit-tracker
 # Habit tracker
 
 A small web app for building daily habits, made with Python and Flask.
